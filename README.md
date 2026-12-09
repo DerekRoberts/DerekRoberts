@@ -1,1 +1,0 @@
-[GitHub](https://github.com/DerekRoberts) · [LinkedIn](https://www.linkedin.com/in/derekroberts) · [Resume](https://github.com/DerekRoberts/Resume) · [Medium](https://derek-roberts.medium.com) · [Facebook](https://www.facebook.com/DerekTARoberts)
